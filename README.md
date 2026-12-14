@@ -341,4 +341,4 @@ and MIT respectively). **Get Tools** downloads them from the official
 [nodejs.org](https://nodejs.org/dist/) release pages. Respect the terms of service and copyright of
 whatever you download.
 
-SnagDL itself is released under the [MIT License](LICENSE).
+SnagDL itself is released under the [MIT License](LICENSE). The released exe contains the AutoHotkey v2 interpreter, which is under the GNU GPL v2. See [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).

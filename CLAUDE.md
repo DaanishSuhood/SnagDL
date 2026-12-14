@@ -28,6 +28,9 @@ Port fixes to the update logic across in both directions.
 
 - **MIT licence.** yt-dlp (Unlicense), ffmpeg (the BtbN GPL build) and Node.js are downloaded at run time and never
   bundled or committed. That keeps the repo MIT. They're git-ignored; keep it that way.
+- `SnagDL.exe` embeds the AutoHotkey interpreter (GPLv2). `THIRD-PARTY-NOTICES.txt` (the notice plus the
+  GPLv2 text) is in the repo root and the installer copies it beside `LICENSE.txt`. Keep both; the app's own
+  code stays MIT.
 - Never change the installer's `AppId`: it is how upgrades find the existing install, and the app reads it too.
 - Installed per user (`PrivilegesRequired=lowest`) because the app writes its tools and log beside its own exe.
   No UAC prompt.
