@@ -30,7 +30,8 @@ Port fixes to the update logic across in both directions.
   bundled or committed. That keeps the repo MIT. They're git-ignored; keep it that way.
 - `SnagDL.exe` embeds the AutoHotkey interpreter (GPLv2). `THIRD-PARTY-NOTICES.txt` (the notice plus the
   GPLv2 text) is in the repo root and the installer copies it beside `LICENSE.txt`. Keep both; the app's own
-  code stays MIT.
+  code stays MIT. Attach the file to every release too: it is the portable exe's only copy, and the
+  About box (tray menu > About SnagDL) points to it.
 - Never change the installer's `AppId`: it is how upgrades find the existing install, and the app reads it too.
 - Installed per user (`PrivilegesRequired=lowest`) because the app writes its tools and log beside its own exe.
   No UAC prompt.

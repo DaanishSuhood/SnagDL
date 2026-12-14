@@ -308,7 +308,7 @@ stamps the exe from that same line, and `publish.ps1` checks that the two agree.
 | `SHA256SUMS.txt` listing both | An update whose file is not listed, or does not match, is refused |
 
 ```powershell
-gh release create v1.1.0 artifacts\publish\SnagDL.exe artifacts\installer\SnagDL-Setup-1.1.0.exe artifacts\SHA256SUMS.txt
+gh release create v1.1.0 artifacts\publish\SnagDL.exe artifacts\installer\SnagDL-Setup-1.1.0.exe artifacts\SHA256SUMS.txt THIRD-PARTY-NOTICES.txt
 ```
 
 Copies older than the first release with **Update SnagDL** (1.0.0 and earlier) cannot update themselves.

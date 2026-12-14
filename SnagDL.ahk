@@ -197,6 +197,10 @@ GetToolsBtn.OnEvent("Click", GetTools)
 AppUpdateBtn := MainGui.AddButton("x+10 yp w114 h32", "Update SnagDL")
 AppUpdateBtn.OnEvent("Click", AppUpdateClicked)
 
+; About lives in the tray menu: the button row has no room for it.
+A_TrayMenu.Insert("1&", "&About SnagDL", (*) => AppAbout())
+A_TrayMenu.Insert("2&")
+
 ; Status and the tool inventory share one line; the log is folded away until
 ; it is wanted, which is usually only when something has gone wrong.
 StatusText := MainGui.AddText("xm y+10 w570", "Idle")
@@ -933,6 +937,14 @@ StartMarquee() {
 StopMarquee() {
     SendMessage(0x040A, 0, 0, , ProgressBar)
     WinSetStyle("-0x08", ProgressBar.Hwnd)
+}
+
+AppAbout() {
+    if MsgBox("SnagDL " AppVersion (A_IsCompiled ? "" : " (running as a script)")
+        . "`n`nIncludes AutoHotkey v2, licensed under the GNU GPL v2. See THIRD-PARTY-NOTICES.txt in the"
+        . " install folder or on the project page."
+        . "`n`nhttps://github.com/" AppRepo "`n`nOpen the project page?", "About SnagDL", "YesNo Iconi") = "Yes"
+        Run("https://github.com/" AppRepo)
 }
 
 UpdateYtDlp(*) {
